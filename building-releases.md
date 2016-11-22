@@ -8,3 +8,4 @@ and check here for the release to pop up: https://dampevm3.unige.ch/dmpworkflow/
 
 this version is always build from trunk: https://dampevm3.unige.ch/dmpworkflow/releases/DmpWorkflow.devel.tar.gz
 
+proceed to install new version in client/servers using the update.sh script in each machine.
