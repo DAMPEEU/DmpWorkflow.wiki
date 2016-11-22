@@ -6,3 +6,5 @@ ssh workflow@dampevm3.unige.ch "bash ~/makeRelease.sh v2r1p8"
 
 and check here for the release to pop up: https://dampevm3.unige.ch/dmpworkflow/releases/
 
+this version is always build from trunk: https://dampevm3.unige.ch/dmpworkflow/releases/DmpWorkflow.devel.tar.gz
+
