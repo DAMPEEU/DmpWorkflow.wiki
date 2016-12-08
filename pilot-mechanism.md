@@ -11,4 +11,4 @@ To submit a pilot, `dampe-cli-fetch-new-jobs --pilot` is used. In this mode, onl
 ## Remarks:
 * PilotInstances do not support RollBack, instead one should always submit new pilots.
 * A related change introduced in v2r2 is the possibility to disable monitoring of resources (at the job level). Pilots have the resource monitor enabled by default. If disabled, only status updates are reported to the server, which should help reduce the overall request load on each endpoint.
-* pilots are not listed amongst the normal job summary under <http://DAMPE_WORKFLOW_URL:5000/> but a pilot summary is provided under <http://DAMPE_WORKFLOW_URL:5000/pilots/> instead.
+* pilots are not listed amongst the normal job summary under http://DAMPE_WORKFLOW_URL:5000/ but a pilot summary is provided under http://DAMPE_WORKFLOW_URL:5000/pilots/ instead.
