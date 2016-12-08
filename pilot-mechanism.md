@@ -1,4 +1,3 @@
-# Pilot Mechanism in DmpWorkflow
 *Summary*: Description of Pilot Mechanism implemented in v2r2 and later
 
 ## Introduction:
