@@ -8,3 +8,6 @@ Pilots are implemented as special type of Job & JobInstance. A standard pilot bo
 
 To submit a pilot, `dampe-cli-fetch-new-jobs --pilot` is used. In this mode, only *JobInstances* that have parent *Job*s of type *Pilot* are being pulled and submitted. Unlike normal instances, PilotInstances are created based on the appearance of *JobInstance*s in the system with status *New*. For this, a server daemon `dampe-server-run-pilot-agent` is running which specifies the number of pilots running on each HPC site inside a *yaml* configuration script. PilotInstances are always spawn in fill-in mode, i.e. if more pilots are required, the configuration file should be updated for the corresponding HPC site.
 
+## Remarks:
+* PilotInstances do not support RollBack, instead one should always submit new pilots.
+* A related change introduced in v2r2 is the possibility to disable monitoring of resources (at the job level). Pilots have the resource monitor enabled by default. If disabled, only status updates are reported to the server, which should help reduce the overall request load on each endpoint.
