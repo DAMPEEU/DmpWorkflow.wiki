@@ -7,3 +7,5 @@ Welcome to the DmpWorkflow wiki!
 [[installing releases]]
 
 [[pilot mechanism]]
+
+[[task creation & job submission]]
