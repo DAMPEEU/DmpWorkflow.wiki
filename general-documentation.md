@@ -7,5 +7,5 @@ Being a production system in an experimental collaboration, the documentation is
 
 #### DAMPE-specific
 * [CNAF funding request Q1-2016](https://github.com/DAMPEEU/DOC/blob/master/workflow/cnaf_request_q12016.pdf)
+* [CSCS funding request (DRAFT)](https://github.com/DAMPEEU/DOC/blob/master/workflow/CSCS_Q22017.pdf)
 * [CNAF Presentation / Intro](https://github.com/DAMPEEU/DOC/blob/master/workflow/DmpWorkflow_CNAF.pdf)
-
