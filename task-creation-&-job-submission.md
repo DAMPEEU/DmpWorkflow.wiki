@@ -81,7 +81,10 @@ exit ${RC}
 ```
 
 ### TASK Creation.
-simply use 'dampe-cli-create-job -i <name of your xml file>'. This will create an empty TASK without any instances. Note that wherever you may have a valid client installation, this command can be issued. Likewise, TASK-INSTANCE creation can be done through the CLI as well: 'dampe-cli-create-jobInstance' (see --help menu of each of these CLI tools). 
+simply use 
+```dampe-cli-create-job -i <name of your xml file>``` 
+This will create an empty TASK without any instances. Note that wherever you may have a valid client installation, this command can be issued. Likewise, TASK-INSTANCE creation can be done through the CLI as well: 
+```dampe-cli-create-jobInstance' (see --help menu of each of these CLI tools).```
 ### Bulk Creation.
 I found that when submitting many instances at once, it may be more straightforward to directly talk to the server (avoiding the HTTP server in between). The downside is that when using the API directly, you can do a lot of damage (sic!). Assuming you can connect to one of the hosts that run a workflow-server version, you can use the API in the following script
 
