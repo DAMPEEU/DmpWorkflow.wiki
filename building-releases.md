@@ -51,3 +51,5 @@ Consequently, tar-balls will be found under:
 /UserSpace/dampe_prod/workflow_tarballs/
 
 proceed to install new version in client/servers using the update.sh script in each machine.
+
+ADMIN NOTE: the above script is executed inside a crontab under the dampe_prod user on gridvm7 at UNIGE.
