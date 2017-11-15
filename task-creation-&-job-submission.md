@@ -9,7 +9,7 @@ In this document we refer to a "TASK" as an abstract object that defines the gen
 
 ### A simple task.
 Currently, TASKS are expected to be described in XML markup, since it remains structured, but its <![CDATA[]]> blocks allow putting in the instructions as if you were writing a shell script. Each task contains MetaData, InputFiles, OutputFiles and the actual JobWrapper. Finally, a Comment may be provided. As example, consider the request of simulating Helium ions with DAMPE within an energy range of 10 to 100 TeV. This configuration is expected to run at CNAF which is one of the farms DAMPE has been granted computing resources. In the XML-configuration file, of this "TASK", we define the general procedure (here the 'pipelining' comes into play, as anything that is inside a JobWrapper is executed in sequence). The metadata of this task along with its procedure is stored inside a database (MongoDB), and kept there. A backup of all XML definitions that are associated with a task are also kept on the Geneva SVN server:
-http://dpnc.unige.ch/SVNDAMPE/workflow/taskdef/
+http://dpnc.unige.ch/SVNDAMPE/taskdef/
 
 !Do not use local - this is for testing only!
 
@@ -182,6 +182,5 @@ if len(query1.count()):
 ```
 
 which will, when executed, return you the number of changed TASK-INSTANCES. See [here](http://docs.mongoengine.org/guide/querying.html).
-
 
 
