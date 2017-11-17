@@ -8,4 +8,4 @@ Welcome to the DmpWorkflow wiki!
 
 [[pilot mechanism]]
 
-[[task creation & job submission]]
+[[task creation and job submission]]
