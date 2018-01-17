@@ -9,3 +9,5 @@ Welcome to the DmpWorkflow wiki!
 [[pilot mechanism]]
 
 [[task creation and job submission]]
+
+[[site configuration]]
