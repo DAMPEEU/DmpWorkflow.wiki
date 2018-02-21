@@ -1,1 +1,1 @@
-# site deployment
+Brief: describes steps to start "JobFetcher" component on HPC site
