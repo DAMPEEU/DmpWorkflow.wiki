@@ -7,7 +7,7 @@ where _chunkSize_ and _maxJobs_ are user-specified, for the number of jobs to pr
 ### Run in agent mode
 
 There are several options to run in agent mode: `nohup`, `cron` or `screen` to name a few. You can for example run the following loop inside a screen session:  
-`while true; do python fetcher.py -c 150 -m 2000 ; sleep 600 ; done`  
+`while true; do dampe-cli-fetch-new-jobs -c 150 -m 2000 ; sleep 600 ; done`  
 which will run the fetcher every 10 minutes until the screen session is terminated
 
 Note that to run the fetcher, you will usually use the DAMPE-specific virtual environment.
